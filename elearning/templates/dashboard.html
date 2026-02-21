@@ -1,0 +1,5 @@
+<h2>My Courses</h2>
+
+{% for enroll in enrollments %}
+    <p>{{ enroll.course.title }}</p>
+{% endfor %}
